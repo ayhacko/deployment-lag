@@ -1,0 +1,209 @@
+diff --git a/progress_model/integration.py b/progress_model/integration.py
+index 753eea1..d37dee5 100644
+--- a/progress_model/integration.py
++++ b/progress_model/integration.py
+@@ -710,9 +710,23 @@ class DeploymentPolicy:
+         self.scope = g('rnd_deployment_lag_scope', 'all') or 'all'
+         cap = g('rnd_deployment_progress_cap')
+         self.cap = float(params.progress_at_aa) if cap == 'AC' else (None if cap is None else float(cap))
+-        self.delayed = self.lag > 0 or self.schedule is not None or self.interval > 0
++        # Capability-linked preparation: [[logE, days], ...]. The clear time of each
++        # release depends on the capability it was trained to, so it is only known
++        # during integration; the solver records it in self.events.
++        prep = g('rnd_deployment_prep_by_progress')
++        self.prep = None if prep is None else (np.array([p for p, _ in prep], dtype=float),
++                                               np.array([d for _, d in prep], dtype=float))
++        self.events: List[Tuple[float, float]] = []   # (clear time, training time) per release
++        self.fixed_src: Optional[float] = None        # source time held fixed within a solver segment
++        self.delayed = self.lag > 0 or self.schedule is not None or self.interval > 0 or self.prep is not None
+         self.active = self.delayed or self.cap is not None
+ 
++    def prep_years(self, progress: float) -> float:
++        """Preparation before release for a model trained to this progress level."""
++        if self.prep is None:
++            return 0.0
++        return float(np.interp(progress, self.prep[0], self.prep[1])) / 365.25
++
+     def lag_at(self, t: float) -> float:
+         if self.schedule is None:
+             return self.lag
+@@ -722,7 +736,9 @@ class DeploymentPolicy:
+     def source_time(self, t: float) -> float:
+         if not self.delayed or t <= self.start:
+             return t
+-        cleared = t - self.lag_at(t)                 # models finished by then have waited long enough
++        if self.prep is not None:                    # newest release cleared by t (events recorded by the solver)
++            return max([self.start] + [s for c, s in self.events if c <= t + 1e-12])
++        cleared = t - self.lag_at(t)                # models finished by then have waited long enough
+         if cleared <= self.start:
+             return self.start                        # nothing newer than the start-date model has cleared
+         if self.interval > 0:                        # only whole releases exist
+@@ -793,6 +809,38 @@ class _DenseHistory:
+         return out
+ 
+ 
++def _integrate_capability_linked(policy, segment, history, y, t_start, t_end):
++    """Event-driven integration for rnd_deployment_prep_by_progress.
++
++    Releases are snapshots at start + k*interval. When the solver reaches one, its
++    capability logE(s) is known, so its clear time s + lag + prep(logE(s)) is fixed
++    (and lies ahead). Between events the model doing R&D does not change, so each
++    segment runs with policy.fixed_src held constant and is already in history.
++    """
++    policy.events, policy.fixed_src = [], None
++    t = t_start
++    if policy.start > t_start:                       # before the rule: the frontier does R&D
++        t = min(policy.start, t_end)
++        y = segment(t_start, t, y, cfg.ODE_MAX_STEP)
++    policy.fixed_src = policy.start                  # the model in use when the rule starts
++    next_snap, pending = policy.start + policy.interval, []
++    while t < t_end - 1e-12:
++        b = min([t_end, next_snap] + [c for c, _ in pending])
++        if b > t + 1e-12:
++            y = segment(t, b, y, cfg.ODE_MAX_STEP)
++            t = b
++        if t >= next_snap - 1e-9:                    # a release snapshot: fix when it clears
++            progress = float(history.state(min(next_snap, history.ends[-1]))[0])
++            event = (next_snap + policy.lag + policy.prep_years(progress), next_snap)
++            pending.append(event); policy.events.append(event)
++            next_snap += policy.interval
++        for event in [e for e in pending if e[0] <= t + 1e-9]:
++            pending.remove(event)
++            policy.fixed_src = max(policy.fixed_src, event[1])
++    policy.fixed_src = None                          # output uses source_time, which reads events
++    return y
++
++
+ _LAG_SOLVERS = {'RK45': integrate.RK45, 'Radau': integrate.Radau, 'LSODA': integrate.LSODA}
+ # Tighter than the no-gap ladder (rtol 1e-3): the effects being measured are weeks.
+ _LAG_METHOD_LADDER = [
+@@ -829,7 +877,7 @@ def integrate_progress_with_deployment_lag(
+         """logE of the model doing R&D at t, or None when it is simply the frontier."""
+         value = None
+         if policy.delayed and t > policy.start:
+-            t_src = policy.source_time(t)
++            t_src = policy.fixed_src if policy.fixed_src is not None else policy.source_time(t)
+             if t_src < t:
+                 value = float(history.state(min(t_src, history.ends[-1]))[0])
+         if policy.cap is not None:
+@@ -855,16 +903,22 @@ def integrate_progress_with_deployment_lag(
+                 rates[1] = (1.0 - policy.leakage) * rates[1] + policy.leakage * open_rates[1]
+             return [r if (np.isfinite(r) and r >= 0) else 0.0 for r in rates]
+ 
++        def segment(a, b, y, max_step, _history=history, _rhs=rhs):
++            solver = _LAG_SOLVERS[method](_rhs, a, y, b, max_step=max_step, **tol)
++            while solver.status == 'running':
++                message = solver.step()
++                if solver.status == 'failed':
++                    raise RuntimeError(f"{method} failed at t={solver.t}: {message}")
++                _history.append(solver.t, solver.dense_output())
++            return np.array(solver.y, dtype=float)
++
+         try:
+             y = np.array([initial_progress, initial_research_stock], dtype=float)
+-            for a, b in zip(breakpoints[:-1], breakpoints[1:]):
+-                solver = _LAG_SOLVERS[method](rhs, a, y, b, max_step=policy.max_step(a, b), **tol)
+-                while solver.status == 'running':
+-                    message = solver.step()
+-                    if solver.status == 'failed':
+-                        raise RuntimeError(f"{method} failed at t={solver.t}: {message}")
+-                    history.append(solver.t, solver.dense_output())
+-                y = np.array(solver.y, dtype=float)
++            if policy.prep is None:
++                for a, b in zip(breakpoints[:-1], breakpoints[1:]):
++                    y = segment(a, b, y, policy.max_step(a, b))
++            else:
++                y = _integrate_capability_linked(policy, segment, history, y, t_start, t_end)
+         except Exception as e:
+             if should_reraise(e):
+                 raise
+diff --git a/progress_model/parameters.py b/progress_model/parameters.py
+index a6db0f2..c13d0cb 100644
+--- a/progress_model/parameters.py
++++ b/progress_model/parameters.py
+@@ -182,6 +182,13 @@ class Parameters:
+     # A hard ceiling instead of (or on top of) a delay: no model above this progress
+     # level may be used for AI R&D. A number (logE), or 'AC' for the AC threshold.
+     rnd_deployment_progress_cap: Optional[object] = None
++    # Capability-linked preparation before release: [[progress (logE), days], ...],
++    # linear in progress between the points and flat outside them. The release
++    # snapshot finished at s may do AI R&D from
++    #     s + rnd_deployment_lag_years + prep(logE(s)),
++    # so more capable models wait longer. Needs discrete releases
++    # (rnd_deployment_release_interval_years > 0); not with lag_schedule.
++    rnd_deployment_prep_by_progress: Optional[list] = None
+ 
+     def __post_init__(self):
+         """Validate and sanitize parameters after initialization"""
+@@ -206,6 +213,18 @@ class Parameters:
+             self.rnd_deployment_lag_schedule = [list(x) for x in sched]
+             self.rnd_deployment_lag_start = sched[0][0]
+             lag = max(days for _, days in sched) / 365.25
++        if self.rnd_deployment_prep_by_progress is not None:
++            prep = sorted((float(p), float(days)) for p, days in self.rnd_deployment_prep_by_progress)
++            if not prep or any(days < 0 or not np.isfinite(days) or not np.isfinite(p) for p, days in prep):
++                raise ValueError("rnd_deployment_prep_by_progress needs at least one finite [progress, days] point with days >= 0")
++            if any(p1 <= p0 for (p0, _), (p1, _) in zip(prep, prep[1:])):
++                raise ValueError("rnd_deployment_prep_by_progress: progress levels must be distinct")
++            if self.rnd_deployment_release_interval_years <= 0:
++                raise ValueError("rnd_deployment_prep_by_progress needs discrete releases (rnd_deployment_release_interval_years > 0)")
++            if self.rnd_deployment_lag_schedule is not None:
++                raise ValueError("rnd_deployment_prep_by_progress cannot be combined with rnd_deployment_lag_schedule")
++            self.rnd_deployment_prep_by_progress = [list(x) for x in prep]
++            lag += max(days for _, days in prep) / 365.25   # for the start-date check below
+         if self.rnd_deployment_lag_start is not None:
+             self.rnd_deployment_lag_start = float(self.rnd_deployment_lag_start)
+             if lag > 0 and self.present_day is not None and self.rnd_deployment_lag_start < float(self.present_day) - 1e-9:
+diff --git a/tests/test_rnd_deployment_gap.py b/tests/test_rnd_deployment_gap.py
+index 86ce2fc..79cd862 100644
+--- a/tests/test_rnd_deployment_gap.py
++++ b/tests/test_rnd_deployment_gap.py
+@@ -91,3 +91,48 @@ def test_rule_cannot_start_before_present_day():
+         Parameters(rnd_deployment_lag_years=0.1, rnd_deployment_lag_start=2025.0)
+     with pytest.raises(ValueError):
+         Parameters(rnd_deployment_lag_years=-1.0)
++
++
++# --- Capability-linked preparation (rnd_deployment_prep_by_progress) ---
++
++QUARTER = 90 / 365.25
++
++
++def _ms(results, name):
++    return results['milestones'][name]['time']
++
++
++def test_constant_prep_matches_a_fixed_lag():
++    """A flat prep schedule is the existing fixed lag with discrete releases."""
++    fixed = _run(150, rnd_deployment_release_interval_years=QUARTER)
++    linked = _run(90, rnd_deployment_release_interval_years=QUARTER, rnd_deployment_prep_by_progress=[[0.0, 60.0]])
++    for m in ('AC', 'SAR-level-experiment-selection-skill', 'ASI'):
++        assert _ms(linked, m) == pytest.approx(_ms(fixed, m), abs=1e-3)
++    np.testing.assert_allclose(linked['deployed_progress'], fixed['deployed_progress'], atol=1e-3)
++
++
++def test_prep_that_rises_with_capability_sits_between_its_end_points():
++    base = _run(0)
++    t, p = np.asarray(base['times']), np.asarray(base['progress'])
++    lo, hi = float(np.interp(START, t, p)), float(np.interp(_ms(base, 'AC'), t, p))
++    kw = dict(rnd_deployment_release_interval_years=QUARTER)
++    low = _run(90, rnd_deployment_prep_by_progress=[[0.0, 60.0]], **kw)
++    rising = _run(90, rnd_deployment_prep_by_progress=[[lo, 60.0], [hi, 365.0]], **kw)
++    high = _run(90, rnd_deployment_prep_by_progress=[[0.0, 365.0]], **kw)
++    asi = [_ms(r, 'ASI') for r in (low, rising, high)]
++    assert asi[0] < asi[1] < asi[2]
++    deployed = np.asarray(rising['deployed_progress'])
++    assert np.all(deployed <= np.asarray(rising['progress']) + 1e-9)
++    assert np.all(np.diff(deployed) >= -1e-9)          # the R&D model never goes backwards
++
++
++def test_prep_by_progress_is_validated():
++    with pytest.raises(ValueError, match='discrete releases'):
++        Parameters(rnd_deployment_lag_years=QUARTER, rnd_deployment_lag_start=START,
++                   rnd_deployment_prep_by_progress=[[0.0, 60.0]])
++    with pytest.raises(ValueError, match='cannot be combined'):
++        Parameters(rnd_deployment_release_interval_years=QUARTER, rnd_deployment_lag_schedule=[[START, 30.0]],
++                   rnd_deployment_prep_by_progress=[[0.0, 60.0]])
++    with pytest.raises(ValueError, match='distinct'):
++        Parameters(rnd_deployment_release_interval_years=QUARTER, rnd_deployment_lag_start=START,
++                   rnd_deployment_prep_by_progress=[[1.0, 60.0], [1.0, 90.0]])

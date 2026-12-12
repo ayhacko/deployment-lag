@@ -1,0 +1,18 @@
+group,scenario,Daniel's median,"Daniel, Q3.5 re-tuned",Eli's median,Fast example
+Reference,Dario: 90-day gap from training (reference),228,179,256,222
+14-day public window,"W=14: Eager shipper (2-wk prep, monthly releases)",122,101,132,127
+14-day public window,"W=14: Current practice (2-mo prep, quarterly releases)",277,216,321,258
+14-day public window,"W=14: Cautious (4-mo prep, twice-yearly releases)",435,321,533,388
+90-day public window,"W=90: Eager shipper (2-wk prep, monthly releases)",282,217,324,268
+90-day public window,"W=90: Current practice (2-mo prep, quarterly releases)",407,301,481,372
+90-day public window,"W=90: Cautious (4-mo prep, twice-yearly releases)",548,382,661,480
+"90-day window, prep grows to 1 yr","W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",774,508,969,628
+"90-day window, prep grows to 1 yr","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",767,534,958,653
+"90-day window, prep grows to 1 yr","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",689,512,863,641
+"90-day window, prep grows to 1 yr","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",626,440,773,528
+"90-day window, prep grows to 2 yr","W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",1082,786,1418,961
+"90-day window, prep grows to 2 yr","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",1067,786,1383,961
+"90-day window, prep grows to 2 yr","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",950,647,1184,906
+"90-day window, prep grows to 2 yr","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",785,536,1006,644
+"90-day window, current practice + cap",W=90: Current practice + never releases beyond SAR-level,712,394,1610,579
+"90-day window, current practice + cap",W=90: Current practice + never releases beyond AC,1627,834,3042,1488

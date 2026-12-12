@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+# separate clone of github.com/Eccentr1city/aifm-gap; see README.md
+aifm-gap/

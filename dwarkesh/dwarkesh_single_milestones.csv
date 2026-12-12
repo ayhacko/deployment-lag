@@ -1,0 +1,289 @@
+parameter_set,scenario,milestone,year,date,frontier_progress_ooms,frontier_effective_compute_log10,frontier_eci
+Daniel's median (preset daniel-08-16-26),Dario: 90-day gap from training (reference),AC,2027.8343,2027-11-02,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),Dario: 90-day gap from training (reference),SAR,2028.5872,2028-08-03,39.25725,32.14617,204.42
+Daniel's median (preset daniel-08-16-26),Dario: 90-day gap from training (reference),TED-AI,2029.0114,2029-01-05,40.91126,33.80018,219.97
+Daniel's median (preset daniel-08-16-26),Dario: 90-day gap from training (reference),ASI,2029.5508,2029-07-21,44.21890,37.10781,251.06
+Daniel's median (preset daniel-08-16-26),"W=14: Eager shipper (2-wk prep, monthly releases)",AC,2027.8139,2027-10-25,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=14: Eager shipper (2-wk prep, monthly releases)",SAR,2028.4892,2028-06-28,39.25723,32.14614,204.42
+Daniel's median (preset daniel-08-16-26),"W=14: Eager shipper (2-wk prep, monthly releases)",TED-AI,2028.8433,2028-11-05,40.91135,33.80026,219.97
+Daniel's median (preset daniel-08-16-26),"W=14: Eager shipper (2-wk prep, monthly releases)",ASI,2029.2624,2029-04-07,44.21900,37.10791,251.06
+Daniel's median (preset daniel-08-16-26),"W=14: Current practice (2-mo prep, quarterly releases)",AC,2027.8437,2027-11-05,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=14: Current practice (2-mo prep, quarterly releases)",SAR,2028.6367,2028-08-21,39.25725,32.14616,204.42
+Daniel's median (preset daniel-08-16-26),"W=14: Current practice (2-mo prep, quarterly releases)",TED-AI,2029.0969,2029-02-05,40.91127,33.80018,219.97
+Daniel's median (preset daniel-08-16-26),"W=14: Current practice (2-mo prep, quarterly releases)",ASI,2029.6854,2029-09-08,44.21897,37.10789,251.06
+Daniel's median (preset daniel-08-16-26),"W=14: Cautious (4-mo prep, twice-yearly releases)",AC,2027.8661,2027-11-13,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=14: Cautious (4-mo prep, twice-yearly releases)",SAR,2028.7835,2028-10-14,39.25723,32.14614,204.42
+Daniel's median (preset daniel-08-16-26),"W=14: Cautious (4-mo prep, twice-yearly releases)",TED-AI,2029.3599,2029-05-12,40.91122,33.80013,219.97
+Daniel's median (preset daniel-08-16-26),"W=14: Cautious (4-mo prep, twice-yearly releases)",ASI,2030.1177,2030-02-13,44.21889,37.10780,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Eager shipper (2-wk prep, monthly releases)",AC,2027.8437,2027-11-05,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Eager shipper (2-wk prep, monthly releases)",SAR,2028.6376,2028-08-21,39.25724,32.14615,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Eager shipper (2-wk prep, monthly releases)",TED-AI,2029.0995,2029-02-06,40.91123,33.80015,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Eager shipper (2-wk prep, monthly releases)",ASI,2029.7007,2029-09-14,44.21889,37.10780,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Current practice (2-mo prep, quarterly releases)",AC,2027.8606,2027-11-11,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Current practice (2-mo prep, quarterly releases)",SAR,2028.7460,2028-09-30,39.25724,32.14615,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Current practice (2-mo prep, quarterly releases)",TED-AI,2029.3013,2029-04-21,40.91124,33.80015,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Current practice (2-mo prep, quarterly releases)",ASI,2030.0415,2030-01-16,44.21889,37.10780,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Cautious (4-mo prep, twice-yearly releases)",AC,2027.8686,2027-11-14,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Cautious (4-mo prep, twice-yearly releases)",SAR,2028.8557,2028-11-09,39.25723,32.14614,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Cautious (4-mo prep, twice-yearly releases)",TED-AI,2029.5321,2029-07-14,40.91125,33.80016,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Cautious (4-mo prep, twice-yearly releases)",ASI,2030.4288,2030-06-07,44.21888,37.10779,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",AC,2027.8686,2027-11-14,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",SAR,2028.9739,2028-12-22,39.25722,32.14613,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",TED-AI,2029.8828,2029-11-19,40.91124,33.80015,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",ASI,2031.0470,2031-01-18,44.21889,37.10780,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",AC,2027.8680,2027-11-14,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",SAR,2028.9468,2028-12-13,39.25722,32.14613,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",TED-AI,2029.8684,2029-11-14,40.91123,33.80014,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",ASI,2031.0288,2031-01-12,44.21888,37.10779,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",AC,2027.8606,2027-11-11,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",SAR,2028.7762,2028-10-11,39.25723,32.14614,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",TED-AI,2029.5464,2029-07-19,40.91124,33.80015,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",ASI,2030.8143,2030-10-25,44.21889,37.10780,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",AC,2027.8606,2027-11-11,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",SAR,2028.7669,2028-10-08,39.25723,32.14614,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",TED-AI,2029.4585,2029-06-17,40.91123,33.80014,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",ASI,2030.6422,2030-08-23,44.21888,37.10779,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",AC,2027.8686,2027-11-14,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",SAR,2029.0523,2029-01-20,39.25721,32.14612,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",TED-AI,2030.4284,2030-06-06,40.91122,33.80014,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",ASI,2031.8902,2031-11-22,44.21887,37.10778,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",AC,2027.8686,2027-11-14,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",SAR,2029.0047,2029-01-03,39.25721,32.14613,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",TED-AI,2030.2988,2030-04-20,40.91122,33.80013,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",ASI,2031.8489,2031-11-07,44.21888,37.10779,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",AC,2027.8606,2027-11-11,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",SAR,2028.7833,2028-10-14,39.25722,32.14614,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",TED-AI,2029.6751,2029-09-04,40.91123,33.80014,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",ASI,2031.5292,2031-07-13,44.21887,37.10779,251.06
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",AC,2027.8606,2027-11-11,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",SAR,2028.7768,2028-10-11,39.25722,32.14614,204.42
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",TED-AI,2029.5619,2029-07-25,40.91123,33.80014,219.97
+Daniel's median (preset daniel-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",ASI,2031.0774,2031-01-29,44.21888,37.10779,251.06
+Daniel's median (preset daniel-08-16-26),W=90: Current practice + never releases beyond SAR-level,AC,2027.8606,2027-11-11,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),W=90: Current practice + never releases beyond SAR-level,SAR,2028.7460,2028-09-30,39.25724,32.14615,204.42
+Daniel's median (preset daniel-08-16-26),W=90: Current practice + never releases beyond SAR-level,TED-AI,2029.3014,2029-04-21,40.91124,33.80015,219.97
+Daniel's median (preset daniel-08-16-26),W=90: Current practice + never releases beyond SAR-level,ASI,2030.8775,2030-11-17,44.21887,37.10779,251.06
+Daniel's median (preset daniel-08-16-26),W=90: Current practice + never releases beyond AC,AC,2027.8606,2027-11-11,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),W=90: Current practice + never releases beyond AC,SAR,2028.7809,2028-10-13,39.25721,32.14612,204.42
+Daniel's median (preset daniel-08-16-26),W=90: Current practice + never releases beyond AC,TED-AI,2029.8271,2029-10-30,40.91123,33.80014,219.97
+Daniel's median (preset daniel-08-16-26),W=90: Current practice + never releases beyond AC,ASI,2033.3821,2033-05-20,44.21887,37.10778,251.06
+Daniel's median (preset daniel-08-16-26),No rule (baseline),AC,2027.7876,2027-10-15,37.60337,30.49228,188.88
+Daniel's median (preset daniel-08-16-26),No rule (baseline),SAR,2028.3752,2028-05-17,39.25734,32.14625,204.43
+Daniel's median (preset daniel-08-16-26),No rule (baseline),TED-AI,2028.6452,2028-08-24,40.91149,33.80040,219.97
+Daniel's median (preset daniel-08-16-26),No rule (baseline),ASI,2028.9275,2028-12-05,44.21919,37.10810,251.06
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",Dario: 90-day gap from training (reference),AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",Dario: 90-day gap from training (reference),SAR,2027.5531,2027-07-22,37.53409,30.41094,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",Dario: 90-day gap from training (reference),TED-AI,2027.8972,2027-11-24,38.77224,31.64908,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",Dario: 90-day gap from training (reference),ASI,2028.2752,2028-04-11,41.24828,34.12512,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Eager shipper (2-wk prep, monthly releases)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Eager shipper (2-wk prep, monthly releases)",SAR,2027.5031,2027-07-04,37.53412,30.41097,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Eager shipper (2-wk prep, monthly releases)",TED-AI,2027.7807,2027-10-13,38.77220,31.64904,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Eager shipper (2-wk prep, monthly releases)",ASI,2028.0633,2028-01-24,41.24839,34.12524,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Current practice (2-mo prep, quarterly releases)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Current practice (2-mo prep, quarterly releases)",SAR,2027.5729,2027-07-29,37.53408,30.41092,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Current practice (2-mo prep, quarterly releases)",TED-AI,2027.9481,2027-12-13,38.77222,31.64906,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Current practice (2-mo prep, quarterly releases)",ASI,2028.3787,2028-05-19,41.24818,34.12503,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Cautious (4-mo prep, twice-yearly releases)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Cautious (4-mo prep, twice-yearly releases)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Cautious (4-mo prep, twice-yearly releases)",TED-AI,2028.0907,2028-02-03,38.77216,31.64901,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=14: Cautious (4-mo prep, twice-yearly releases)",ASI,2028.6665,2028-09-01,41.24813,34.12497,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Eager shipper (2-wk prep, monthly releases)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Eager shipper (2-wk prep, monthly releases)",SAR,2027.5750,2027-07-30,37.53409,30.41093,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Eager shipper (2-wk prep, monthly releases)",TED-AI,2027.9538,2027-12-15,38.77224,31.64908,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Eager shipper (2-wk prep, monthly releases)",ASI,2028.3805,2028-05-19,41.24812,34.12497,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Current practice (2-mo prep, quarterly releases)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Current practice (2-mo prep, quarterly releases)",SAR,2027.6066,2027-08-10,37.53407,30.41091,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Current practice (2-mo prep, quarterly releases)",TED-AI,2028.0768,2028-01-29,38.77220,31.64904,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Current practice (2-mo prep, quarterly releases)",ASI,2028.6111,2028-08-12,41.24814,34.12498,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Cautious (4-mo prep, twice-yearly releases)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Cautious (4-mo prep, twice-yearly releases)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Cautious (4-mo prep, twice-yearly releases)",TED-AI,2028.1954,2028-03-13,38.77220,31.64904,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Cautious (4-mo prep, twice-yearly releases)",ASI,2028.8331,2028-11-01,41.24813,34.12497,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",TED-AI,2028.2729,2028-04-10,38.77217,31.64901,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",ASI,2029.1776,2029-03-07,41.24811,34.12495,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",TED-AI,2028.3200,2028-04-27,38.77215,31.64899,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",ASI,2029.2475,2029-04-01,41.24813,34.12497,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",TED-AI,2028.2272,2028-03-24,38.77217,31.64901,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",ASI,2029.1868,2029-03-10,41.24812,34.12496,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",TED-AI,2028.1856,2028-03-09,38.77218,31.64903,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",ASI,2028.9907,2028-12-29,41.24810,34.12494,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",TED-AI,2028.3200,2028-04-27,38.77215,31.64899,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",ASI,2029.9377,2029-12-09,41.24810,34.12495,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",TED-AI,2028.3200,2028-04-27,38.77215,31.64899,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",ASI,2029.9377,2029-12-09,41.24810,34.12495,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",TED-AI,2028.2967,2028-04-19,38.77217,31.64901,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",ASI,2029.5565,2029-07-23,41.24810,34.12494,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",SAR,2027.6079,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",TED-AI,2028.2333,2028-03-26,38.77217,31.64901,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)","W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",ASI,2029.2545,2029-04-04,41.24811,34.12495,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",W=90: Current practice + never releases beyond SAR-level,AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",W=90: Current practice + never releases beyond SAR-level,SAR,2027.6066,2027-08-10,37.53407,30.41091,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",W=90: Current practice + never releases beyond SAR-level,TED-AI,2028.0769,2028-01-29,38.77220,31.64904,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",W=90: Current practice + never releases beyond SAR-level,ASI,2028.8660,2028-11-13,41.24811,34.12495,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",W=90: Current practice + never releases beyond AC,AC,2026.9781,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",W=90: Current practice + never releases beyond AC,SAR,2027.6077,2027-08-11,37.53406,30.41090,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",W=90: Current practice + never releases beyond AC,TED-AI,2028.2880,2028-04-15,38.77216,31.64900,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",W=90: Current practice + never releases beyond AC,ASI,2030.0688,2030-01-26,41.24809,34.12494,219.79
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",No rule (baseline),AC,2026.9779,2026-12-24,36.29606,29.17290,175.66
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",No rule (baseline),SAR,2027.4333,2027-06-08,37.53419,30.41104,186.69
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",No rule (baseline),TED-AI,2027.6302,2027-08-19,38.77219,31.64903,197.72
+"Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)",No rule (baseline),ASI,2027.7863,2027-10-15,41.24969,34.12653,219.80
+Eli's median (preset eli-08-16-26),Dario: 90-day gap from training (reference),AC,2028.4865,2028-06-27,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),Dario: 90-day gap from training (reference),SAR,2029.2785,2029-04-13,40.31555,33.21616,215.46
+Eli's median (preset eli-08-16-26),Dario: 90-day gap from training (reference),TED-AI,2030.0936,2030-02-04,43.48089,36.38150,245.75
+Eli's median (preset eli-08-16-26),Dario: 90-day gap from training (reference),ASI,2030.9913,2030-12-29,47.71068,40.61130,286.22
+Eli's median (preset eli-08-16-26),"W=14: Eager shipper (2-wk prep, monthly releases)",AC,2028.4529,2028-06-15,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=14: Eager shipper (2-wk prep, monthly releases)",SAR,2029.1588,2029-02-28,40.31555,33.21617,215.46
+Eli's median (preset eli-08-16-26),"W=14: Eager shipper (2-wk prep, monthly releases)",TED-AI,2029.8526,2029-11-08,43.48089,36.38151,245.75
+Eli's median (preset eli-08-16-26),"W=14: Eager shipper (2-wk prep, monthly releases)",ASI,2030.6525,2030-08-27,47.71069,40.61131,286.22
+Eli's median (preset eli-08-16-26),"W=14: Current practice (2-mo prep, quarterly releases)",AC,2028.5024,2028-07-03,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=14: Current practice (2-mo prep, quarterly releases)",SAR,2029.3405,2029-05-05,40.31553,33.21614,215.46
+Eli's median (preset eli-08-16-26),"W=14: Current practice (2-mo prep, quarterly releases)",TED-AI,2030.2135,2030-03-20,43.48088,36.38150,245.75
+Eli's median (preset eli-08-16-26),"W=14: Current practice (2-mo prep, quarterly releases)",ASI,2031.1681,2031-03-03,47.71069,40.61130,286.22
+Eli's median (preset eli-08-16-26),"W=14: Cautious (4-mo prep, twice-yearly releases)",AC,2028.5474,2028-07-19,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=14: Cautious (4-mo prep, twice-yearly releases)",SAR,2029.5278,2029-07-13,40.31554,33.21616,215.46
+Eli's median (preset eli-08-16-26),"W=14: Cautious (4-mo prep, twice-yearly releases)",TED-AI,2030.5989,2030-08-08,43.48085,36.38146,245.75
+Eli's median (preset eli-08-16-26),"W=14: Cautious (4-mo prep, twice-yearly releases)",ASI,2031.7510,2031-10-02,47.71068,40.61129,286.22
+Eli's median (preset eli-08-16-26),"W=90: Eager shipper (2-wk prep, monthly releases)",AC,2028.5033,2028-07-03,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Eager shipper (2-wk prep, monthly releases)",SAR,2029.3427,2029-05-06,40.31555,33.21617,215.46
+Eli's median (preset eli-08-16-26),"W=90: Eager shipper (2-wk prep, monthly releases)",TED-AI,2030.2231,2030-03-23,43.48088,36.38149,245.75
+Eli's median (preset eli-08-16-26),"W=90: Eager shipper (2-wk prep, monthly releases)",ASI,2031.1763,2031-03-06,47.71069,40.61131,286.22
+Eli's median (preset eli-08-16-26),"W=90: Current practice (2-mo prep, quarterly releases)",AC,2028.5382,2028-07-16,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Current practice (2-mo prep, quarterly releases)",SAR,2029.4883,2029-06-28,40.31554,33.21615,215.46
+Eli's median (preset eli-08-16-26),"W=90: Current practice (2-mo prep, quarterly releases)",TED-AI,2030.5214,2030-07-10,43.48085,36.38147,245.75
+Eli's median (preset eli-08-16-26),"W=90: Current practice (2-mo prep, quarterly releases)",ASI,2031.6077,2031-08-11,47.71069,40.61130,286.22
+Eli's median (preset eli-08-16-26),"W=90: Cautious (4-mo prep, twice-yearly releases)",AC,2028.5730,2028-07-29,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Cautious (4-mo prep, twice-yearly releases)",SAR,2029.6566,2029-08-29,40.31554,33.21616,215.46
+Eli's median (preset eli-08-16-26),"W=90: Cautious (4-mo prep, twice-yearly releases)",TED-AI,2030.8550,2030-11-09,43.48086,36.38147,245.75
+Eli's median (preset eli-08-16-26),"W=90: Cautious (4-mo prep, twice-yearly releases)",ASI,2032.1013,2032-02-07,47.71068,40.61130,286.22
+Eli's median (preset eli-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",AC,2028.5894,2028-08-04,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",SAR,2029.8973,2029-11-25,40.31553,33.21615,215.46
+Eli's median (preset eli-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",TED-AI,2031.4029,2031-05-28,43.48085,36.38147,245.75
+Eli's median (preset eli-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",ASI,2032.9441,2032-12-12,47.71068,40.61130,286.22
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",AC,2028.5694,2028-07-27,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",SAR,2029.8288,2029-10-31,40.31553,33.21614,215.46
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",TED-AI,2031.3598,2031-05-12,43.48084,36.38145,245.75
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",ASI,2032.9121,2032-11-30,47.71068,40.61129,286.22
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",AC,2028.5383,2028-07-16,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",SAR,2029.5326,2029-07-14,40.31554,33.21615,215.46
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",TED-AI,2031.0722,2031-01-27,43.48085,36.38146,245.75
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",ASI,2032.6526,2032-08-27,47.71068,40.61129,286.22
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",AC,2028.5383,2028-07-16,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",SAR,2029.5103,2029-07-06,40.31552,33.21614,215.46
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",TED-AI,2030.7882,2030-10-16,43.48085,36.38146,245.75
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",ASI,2032.4058,2032-05-29,47.71068,40.61130,286.22
+Eli's median (preset eli-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",AC,2028.6037,2028-08-09,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",SAR,2030.1186,2030-02-13,40.31552,33.21614,215.46
+Eli's median (preset eli-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",TED-AI,2032.1655,2032-03-02,43.48085,36.38146,245.75
+Eli's median (preset eli-08-16-26),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",ASI,2034.1719,2034-03-05,47.71068,40.61129,286.22
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",AC,2028.5844,2028-08-02,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",SAR,2029.9666,2029-12-20,40.31553,33.21614,215.46
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",TED-AI,2032.0978,2032-02-06,43.48085,36.38146,245.75
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",ASI,2034.0777,2034-01-29,47.71068,40.61129,286.22
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",AC,2028.5383,2028-07-16,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",SAR,2029.5532,2029-07-22,40.31554,33.21615,215.46
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",TED-AI,2031.4357,2031-06-09,43.48084,36.38146,245.75
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",ASI,2033.5320,2033-07-14,47.71068,40.61129,286.22
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",AC,2028.5383,2028-07-16,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",SAR,2029.5284,2029-07-13,40.31553,33.21615,215.46
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",TED-AI,2030.9995,2031-01-01,43.48084,36.38146,245.75
+Eli's median (preset eli-08-16-26),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",ASI,2033.0436,2033-01-17,47.71068,40.61129,286.22
+Eli's median (preset eli-08-16-26),W=90: Current practice + never releases beyond SAR-level,AC,2028.5382,2028-07-16,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),W=90: Current practice + never releases beyond SAR-level,SAR,2029.4883,2029-06-28,40.31554,33.21615,215.46
+Eli's median (preset eli-08-16-26),W=90: Current practice + never releases beyond SAR-level,TED-AI,2030.7025,2030-09-14,43.48084,36.38146,245.75
+Eli's median (preset eli-08-16-26),W=90: Current practice + never releases beyond SAR-level,ASI,2034.6970,2034-09-12,47.71067,40.61129,286.22
+Eli's median (preset eli-08-16-26),W=90: Current practice + never releases beyond AC,AC,2028.5382,2028-07-16,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),W=90: Current practice + never releases beyond AC,SAR,2029.5478,2029-07-20,40.31553,33.21615,215.46
+Eli's median (preset eli-08-16-26),W=90: Current practice + never releases beyond AC,TED-AI,2032.2620,2032-04-06,43.48084,36.38145,245.75
+Eli's median (preset eli-08-16-26),W=90: Current practice + never releases beyond AC,ASI,2038.6200,2038-08-15,47.71067,40.61129,286.22
+Eli's median (preset eli-08-16-26),No rule (baseline),AC,2028.4130,2028-05-31,38.54280,31.44341,198.50
+Eli's median (preset eli-08-16-26),No rule (baseline),SAR,2029.0282,2029-01-11,40.31558,33.21620,215.46
+Eli's median (preset eli-08-16-26),No rule (baseline),TED-AI,2029.5849,2029-08-02,43.48095,36.38156,245.75
+Eli's median (preset eli-08-16-26),No rule (baseline),ASI,2030.2904,2030-04-17,47.71068,40.61129,286.22
+Fast example (Q3.5 trajectory q35-near-ac-coding),Dario: 90-day gap from training (reference),AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),Dario: 90-day gap from training (reference),SAR,2027.4195,2027-06-03,38.79223,31.80243,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),Dario: 90-day gap from training (reference),TED-AI,2027.8436,2027-11-05,42.26041,35.27061,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),Dario: 90-day gap from training (reference),ASI,2028.1066,2028-02-09,46.89481,39.90501,238.26
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Eager shipper (2-wk prep, monthly releases)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Eager shipper (2-wk prep, monthly releases)",SAR,2027.3621,2027-05-13,38.79235,31.80255,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Eager shipper (2-wk prep, monthly releases)",TED-AI,2027.6754,2027-09-05,42.26100,35.27120,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Eager shipper (2-wk prep, monthly releases)",ASI,2027.8471,2027-11-06,46.89592,39.90612,238.26
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Current practice (2-mo prep, quarterly releases)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Current practice (2-mo prep, quarterly releases)",SAR,2027.4448,2027-06-12,38.79233,31.80253,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Current practice (2-mo prep, quarterly releases)",TED-AI,2027.9182,2027-12-02,42.26036,35.27055,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Current practice (2-mo prep, quarterly releases)",ASI,2028.2053,2028-03-16,46.89476,39.90496,238.26
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Cautious (4-mo prep, twice-yearly releases)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Cautious (4-mo prep, twice-yearly releases)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Cautious (4-mo prep, twice-yearly releases)",TED-AI,2028.1258,2028-02-16,42.26018,35.27038,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=14: Cautious (4-mo prep, twice-yearly releases)",ASI,2028.5616,2028-07-25,46.89430,39.90449,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Eager shipper (2-wk prep, monthly releases)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Eager shipper (2-wk prep, monthly releases)",SAR,2027.4440,2027-06-12,38.79230,31.80250,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Eager shipper (2-wk prep, monthly releases)",TED-AI,2027.9248,2027-12-05,42.26033,35.27053,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Eager shipper (2-wk prep, monthly releases)",ASI,2028.2328,2028-03-26,46.89462,39.90482,238.26
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Current practice (2-mo prep, quarterly releases)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Current practice (2-mo prep, quarterly releases)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Current practice (2-mo prep, quarterly releases)",TED-AI,2028.0981,2028-02-06,42.26020,35.27039,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Current practice (2-mo prep, quarterly releases)",ASI,2028.5166,2028-07-08,46.89437,39.90456,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Cautious (4-mo prep, twice-yearly releases)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Cautious (4-mo prep, twice-yearly releases)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Cautious (4-mo prep, twice-yearly releases)",TED-AI,2028.2666,2028-04-08,42.26018,35.27038,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Cautious (4-mo prep, twice-yearly releases)",ASI,2028.8136,2028-10-25,46.89431,39.90450,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",TED-AI,2028.4690,2028-06-21,42.26011,35.27031,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",ASI,2029.2174,2029-03-21,46.89429,39.90449,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",TED-AI,2028.6484,2028-08-25,42.26011,35.27030,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",ASI,2029.2870,2029-04-16,46.89432,39.90451,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",TED-AI,2028.4584,2028-06-17,42.26011,35.27030,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",ASI,2029.2537,2029-04-04,46.89432,39.90451,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",TED-AI,2028.2608,2028-04-05,42.26011,35.27031,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",ASI,2028.9445,2028-12-12,46.89433,39.90453,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",TED-AI,2028.7569,2028-10-04,42.26010,35.27030,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",ASI,2030.1291,2030-02-17,46.89426,39.90446,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",TED-AI,2028.7569,2028-10-04,42.26010,35.27030,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",ASI,2030.1291,2030-02-17,46.89426,39.90446,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",TED-AI,2028.6586,2028-08-29,42.26010,35.27030,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",ASI,2029.9785,2029-12-24,46.89426,39.90445,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",TED-AI,2028.4232,2028-06-04,42.26012,35.27032,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),"W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",ASI,2029.2620,2029-04-07,46.89426,39.90446,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),W=90: Current practice + never releases beyond SAR-level,AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),W=90: Current practice + never releases beyond SAR-level,SAR,2027.4663,2027-06-20,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),W=90: Current practice + never releases beyond SAR-level,TED-AI,2028.1041,2028-02-08,42.26019,35.27039,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),W=90: Current practice + never releases beyond SAR-level,ASI,2029.0839,2029-02-01,46.89425,39.90445,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),W=90: Current practice + never releases beyond AC,AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),W=90: Current practice + never releases beyond AC,SAR,2027.4749,2027-06-23,38.79226,31.80246,186.84
+Fast example (Q3.5 trajectory q35-near-ac-coding),W=90: Current practice + never releases beyond AC,TED-AI,2028.7837,2028-10-14,42.26010,35.27030,208.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),W=90: Current practice + never releases beyond AC,ASI,2031.5734,2031-07-29,46.89424,39.90444,238.25
+Fast example (Q3.5 trajectory q35-near-ac-coding),No rule (baseline),AC,2026.9048,2026-11-27,36.85003,29.86023,174.52
+Fast example (Q3.5 trajectory q35-near-ac-coding),No rule (baseline),SAR,2027.2773,2027-04-12,38.79260,31.80280,186.85
+Fast example (Q3.5 trajectory q35-near-ac-coding),No rule (baseline),TED-AI,2027.4449,2027-06-12,42.26507,35.27527,208.88
+Fast example (Q3.5 trajectory q35-near-ac-coding),No rule (baseline),ASI,2027.4983,2027-07-02,46.90779,39.91798,238.34

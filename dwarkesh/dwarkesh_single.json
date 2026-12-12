@@ -1,0 +1,1939 @@
+{
+  "description": "Dwarkesh Patel's rule (a model may do AI R&D only after it has been publicly deployed for a set period) in the AI Futures Model, aifm-gap fork. Each scenario is compared with the model's no-rule baseline, where every new model is used for R&D immediately.",
+  "rule_starts": "2026-12-01",
+  "units": {
+    "delay_days": "days later than the no-rule baseline (null: milestone not reached by 2100)",
+    "rnd_model_age_days_at_milestone": "how far the model doing R&D trails the frontier, in days, when the frontier reaches the milestone under the rule",
+    "dates": "YYYY-MM-DD"
+  },
+  "parameter_sets": {
+    "Daniel's median (preset daniel-08-16-26)": {
+      "baseline_milestone_dates": {
+        "AC": "2027-10-15",
+        "SAR": "2028-05-17",
+        "TED-AI": "2028-08-24",
+        "ASI": "2028-12-05"
+      },
+      "scenarios": [
+        {
+          "scenario": "Dario: 90-day gap from training (reference)",
+          "settings": {
+            "gap_days_counted_from_training": 90
+          },
+          "delay_days": {
+            "AC": 17.1,
+            "SAR": 77.4,
+            "TED-AI": 133.7,
+            "ASI": 227.6
+          },
+          "milestone_dates": {
+            "AC": "2027-11-02",
+            "SAR": "2028-08-03",
+            "TED-AI": "2029-01-05",
+            "ASI": "2029-07-21"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 90.0,
+            "SAR": 90.0,
+            "TED-AI": 90.0,
+            "ASI": 90.0
+          }
+        },
+        {
+          "scenario": "W=14: Eager shipper (2-wk prep, monthly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 14,
+            "release_interval_days": 30
+          },
+          "delay_days": {
+            "AC": 9.6,
+            "SAR": 41.6,
+            "TED-AI": 72.4,
+            "ASI": 122.3
+          },
+          "milestone_dates": {
+            "AC": "2027-10-25",
+            "SAR": "2028-06-28",
+            "TED-AI": "2028-11-05",
+            "ASI": "2029-04-07"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 46.5,
+            "SAR": 35.0,
+            "TED-AI": 44.3,
+            "ASI": 47.4
+          }
+        },
+        {
+          "scenario": "W=14: Current practice (2-mo prep, quarterly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 20.5,
+            "SAR": 95.5,
+            "TED-AI": 165.0,
+            "ASI": 276.8
+          },
+          "milestone_dates": {
+            "AC": "2027-11-05",
+            "SAR": "2028-08-21",
+            "TED-AI": "2029-02-05",
+            "ASI": "2029-09-08"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 159.2,
+            "SAR": 88.9,
+            "TED-AI": 76.9,
+            "ASI": 111.9
+          }
+        },
+        {
+          "scenario": "W=14: Cautious (4-mo prep, twice-yearly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 120,
+            "release_interval_days": 180
+          },
+          "delay_days": {
+            "AC": 28.7,
+            "SAR": 149.1,
+            "TED-AI": 261.0,
+            "ASI": 434.7
+          },
+          "milestone_dates": {
+            "AC": "2027-11-13",
+            "SAR": "2028-10-14",
+            "TED-AI": "2029-05-12",
+            "ASI": "2030-02-13"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 167.4,
+            "SAR": 142.5,
+            "TED-AI": 173.0,
+            "ASI": 269.8
+          }
+        },
+        {
+          "scenario": "W=90: Eager shipper (2-wk prep, monthly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 14,
+            "release_interval_days": 30
+          },
+          "delay_days": {
+            "AC": 20.5,
+            "SAR": 95.8,
+            "TED-AI": 165.9,
+            "ASI": 282.4
+          },
+          "milestone_dates": {
+            "AC": "2027-11-05",
+            "SAR": "2028-08-21",
+            "TED-AI": "2029-02-06",
+            "ASI": "2029-09-14"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 129.2,
+            "SAR": 119.2,
+            "TED-AI": 107.9,
+            "ASI": 117.5
+          }
+        },
+        {
+          "scenario": "W=90: Current practice (2-mo prep, quarterly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 26.7,
+            "SAR": 135.4,
+            "TED-AI": 239.6,
+            "ASI": 406.9
+          },
+          "milestone_dates": {
+            "AC": "2027-11-11",
+            "SAR": "2028-09-30",
+            "TED-AI": "2029-04-21",
+            "ASI": "2030-01-16"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 165.4,
+            "SAR": 218.8,
+            "TED-AI": 151.6,
+            "ASI": 152.0
+          }
+        },
+        {
+          "scenario": "W=90: Cautious (4-mo prep, twice-yearly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 120,
+            "release_interval_days": 180
+          },
+          "delay_days": {
+            "AC": 29.6,
+            "SAR": 175.5,
+            "TED-AI": 323.9,
+            "ASI": 548.3
+          },
+          "milestone_dates": {
+            "AC": "2027-11-14",
+            "SAR": "2028-11-09",
+            "TED-AI": "2029-07-14",
+            "ASI": "2030-06-07"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 348.3,
+            "SAR": 348.9,
+            "TED-AI": 235.9,
+            "ASI": 383.4
+          }
+        },
+        {
+          "scenario": "W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "2026-12-01": 60,
+              "2029-01-01": 365
+            },
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 29.6,
+            "SAR": 218.7,
+            "TED-AI": 452.0,
+            "ASI": 774.1
+          },
+          "milestone_dates": {
+            "AC": "2027-11-14",
+            "SAR": "2028-12-22",
+            "TED-AI": "2029-11-19",
+            "ASI": "2031-01-18"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 348.3,
+            "SAR": 482.0,
+            "TED-AI": 518.9,
+            "ASI": 519.2
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at the rule-start frontier capability": 60,
+              "model at AC capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 29.4,
+            "SAR": 208.8,
+            "TED-AI": 446.8,
+            "ASI": 767.5
+          },
+          "milestone_dates": {
+            "AC": "2027-11-14",
+            "SAR": "2028-12-13",
+            "TED-AI": "2029-11-14",
+            "ASI": "2031-01-12"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 258.1,
+            "SAR": 472.1,
+            "TED-AI": 538.7,
+            "ASI": 512.6
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at SAR capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 26.7,
+            "SAR": 146.5,
+            "TED-AI": 329.2,
+            "ASI": 689.1
+          },
+          "milestone_dates": {
+            "AC": "2027-11-11",
+            "SAR": "2028-10-11",
+            "TED-AI": "2029-07-19",
+            "ASI": "2030-10-25"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 165.4,
+            "SAR": 319.8,
+            "TED-AI": 421.1,
+            "ASI": 524.2
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at TED-AI capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 26.7,
+            "SAR": 143.1,
+            "TED-AI": 297.1,
+            "ASI": 626.3
+          },
+          "milestone_dates": {
+            "AC": "2027-11-11",
+            "SAR": "2028-10-08",
+            "TED-AI": "2029-06-17",
+            "ASI": "2030-08-23"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 165.4,
+            "SAR": 226.4,
+            "TED-AI": 299.0,
+            "ASI": 461.4
+          }
+        },
+        {
+          "scenario": "W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "2026-12-01": 60,
+              "2029-01-01": 730
+            },
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 29.6,
+            "SAR": 247.3,
+            "TED-AI": 651.3,
+            "ASI": 1082.1
+          },
+          "milestone_dates": {
+            "AC": "2027-11-14",
+            "SAR": "2029-01-20",
+            "TED-AI": "2030-06-06",
+            "ASI": "2031-11-22"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 348.3,
+            "SAR": 780.7,
+            "TED-AI": 833.3,
+            "ASI": 827.2
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at the rule-start frontier capability": 60,
+              "model at AC capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 29.6,
+            "SAR": 229.9,
+            "TED-AI": 604.0,
+            "ASI": 1067.0
+          },
+          "milestone_dates": {
+            "AC": "2027-11-14",
+            "SAR": "2029-01-03",
+            "TED-AI": "2030-04-20",
+            "ASI": "2031-11-07"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 348.3,
+            "SAR": 583.2,
+            "TED-AI": 875.9,
+            "ASI": 902.1
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at SAR capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 26.7,
+            "SAR": 149.0,
+            "TED-AI": 376.1,
+            "ASI": 950.3
+          },
+          "milestone_dates": {
+            "AC": "2027-11-11",
+            "SAR": "2028-10-14",
+            "TED-AI": "2029-09-04",
+            "ASI": "2031-07-13"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 165.4,
+            "SAR": 322.4,
+            "TED-AI": 558.1,
+            "ASI": 875.3
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at TED-AI capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 26.7,
+            "SAR": 146.7,
+            "TED-AI": 334.8,
+            "ASI": 785.3
+          },
+          "milestone_dates": {
+            "AC": "2027-11-11",
+            "SAR": "2028-10-11",
+            "TED-AI": "2029-07-25",
+            "ASI": "2031-01-29"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 165.4,
+            "SAR": 320.0,
+            "TED-AI": 426.8,
+            "ASI": 710.3
+          }
+        },
+        {
+          "scenario": "W=90: Current practice + never releases beyond SAR-level",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90,
+            "never_releases_beyond": "SAR"
+          },
+          "delay_days": {
+            "AC": 26.7,
+            "SAR": 135.4,
+            "TED-AI": 239.7,
+            "ASI": 712.2
+          },
+          "milestone_dates": {
+            "AC": "2027-11-11",
+            "SAR": "2028-09-30",
+            "TED-AI": "2029-04-21",
+            "ASI": "2030-11-17"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 165.4,
+            "SAR": 218.8,
+            "TED-AI": 202.8,
+            "ASI": 778.5
+          }
+        },
+        {
+          "scenario": "W=90: Current practice + never releases beyond AC",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90,
+            "never_releases_beyond": "AC"
+          },
+          "delay_days": {
+            "AC": 26.7,
+            "SAR": 148.2,
+            "TED-AI": 431.7,
+            "ASI": 1627.0
+          },
+          "milestone_dates": {
+            "AC": "2027-11-11",
+            "SAR": "2028-10-13",
+            "TED-AI": "2029-10-30",
+            "ASI": "2033-05-20"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 165.4,
+            "SAR": 336.1,
+            "TED-AI": 718.2,
+            "ASI": 2016.7
+          }
+        }
+      ]
+    },
+    "Daniel, Q3.5 re-tuned (Q3.5 trajectory q35-daniel-retuned)": {
+      "baseline_milestone_dates": {
+        "AC": "2026-12-24",
+        "SAR": "2027-06-08",
+        "TED-AI": "2027-08-19",
+        "ASI": "2027-10-15"
+      },
+      "scenarios": [
+        {
+          "scenario": "Dario: 90-day gap from training (reference)",
+          "settings": {
+            "gap_days_counted_from_training": 90
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 43.8,
+            "TED-AI": 97.5,
+            "ASI": 178.6
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-07-22",
+            "TED-AI": "2027-11-24",
+            "ASI": "2028-04-11"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 90.0,
+            "TED-AI": 90.0,
+            "ASI": 90.0
+          }
+        },
+        {
+          "scenario": "W=14: Eager shipper (2-wk prep, monthly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 14,
+            "release_interval_days": 30
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 25.5,
+            "TED-AI": 54.9,
+            "ASI": 101.2
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-07-04",
+            "TED-AI": "2027-10-13",
+            "ASI": "2028-01-24"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.1,
+            "SAR": 34.8,
+            "TED-AI": 46.2,
+            "ASI": 29.5
+          }
+        },
+        {
+          "scenario": "W=14: Current practice (2-mo prep, quarterly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 51.0,
+            "TED-AI": 116.1,
+            "ASI": 216.4
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-07-29",
+            "TED-AI": "2027-12-13",
+            "ASI": "2028-05-19"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 150.3,
+            "TED-AI": 107.4,
+            "ASI": 84.6
+          }
+        },
+        {
+          "scenario": "W=14: Cautious (4-mo prep, twice-yearly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 120,
+            "release_interval_days": 180
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 168.2,
+            "ASI": 321.5
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-02-03",
+            "ASI": "2028-09-01"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 249.4,
+            "ASI": 279.7
+          }
+        },
+        {
+          "scenario": "W=90: Eager shipper (2-wk prep, monthly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 14,
+            "release_interval_days": 30
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 51.7,
+            "TED-AI": 118.2,
+            "ASI": 217.1
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-07-30",
+            "TED-AI": "2027-12-15",
+            "ASI": "2028-05-19"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 121.1,
+            "TED-AI": 109.4,
+            "ASI": 115.3
+          }
+        },
+        {
+          "scenario": "W=90: Current practice (2-mo prep, quarterly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.3,
+            "TED-AI": 163.1,
+            "ASI": 301.3
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-10",
+            "TED-AI": "2028-01-29",
+            "ASI": "2028-08-12"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 162.6,
+            "TED-AI": 154.4,
+            "ASI": 169.5
+          }
+        },
+        {
+          "scenario": "W=90: Cautious (4-mo prep, twice-yearly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 120,
+            "release_interval_days": 180
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 206.4,
+            "ASI": 382.3
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-03-13",
+            "ASI": "2028-11-01"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 287.7,
+            "ASI": 340.6
+          }
+        },
+        {
+          "scenario": "W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "2026-12-01": 60,
+              "2029-01-01": 365
+            },
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 234.7,
+            "ASI": 508.2
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-04-10",
+            "ASI": "2029-03-07"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 406.0,
+            "ASI": 466.4
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at the rule-start frontier capability": 60,
+              "model at AC capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 252.0,
+            "ASI": 533.7
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-04-27",
+            "ASI": "2029-04-01"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 513.2,
+            "ASI": 492.0
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at SAR capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 218.0,
+            "ASI": 511.6
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-03-24",
+            "ASI": "2029-03-10"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 389.3,
+            "ASI": 469.8
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at TED-AI capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 202.9,
+            "ASI": 439.9
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-03-09",
+            "ASI": "2028-12-29"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 284.1,
+            "ASI": 398.2
+          }
+        },
+        {
+          "scenario": "W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "2026-12-01": 60,
+              "2029-01-01": 730
+            },
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 252.0,
+            "ASI": 785.8
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-04-27",
+            "ASI": "2029-12-09"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 513.2,
+            "ASI": 834.0
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at the rule-start frontier capability": 60,
+              "model at AC capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 252.0,
+            "ASI": 785.8
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-04-27",
+            "ASI": "2029-12-09"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 513.2,
+            "ASI": 834.0
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at SAR capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 243.4,
+            "ASI": 646.6
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-04-19",
+            "ASI": "2029-07-23"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 414.7,
+            "ASI": 784.8
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at TED-AI capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 220.3,
+            "ASI": 536.3
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-03-26",
+            "ASI": "2029-04-04"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 253.1,
+            "TED-AI": 391.5,
+            "ASI": 584.5
+          }
+        },
+        {
+          "scenario": "W=90: Current practice + never releases beyond SAR-level",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90,
+            "never_releases_beyond": "SAR"
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.3,
+            "TED-AI": 163.2,
+            "ASI": 394.4
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-10",
+            "TED-AI": "2028-01-29",
+            "ASI": "2028-11-13"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 162.6,
+            "TED-AI": 171.8,
+            "ASI": 459.9
+          }
+        },
+        {
+          "scenario": "W=90: Current practice + never releases beyond AC",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90,
+            "never_releases_beyond": "AC"
+          },
+          "delay_days": {
+            "AC": 0.1,
+            "SAR": 63.7,
+            "TED-AI": 240.3,
+            "ASI": 833.7
+          },
+          "milestone_dates": {
+            "AC": "2026-12-24",
+            "SAR": "2027-08-11",
+            "TED-AI": "2028-04-15",
+            "ASI": "2030-01-26"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 23.0,
+            "SAR": 230.0,
+            "TED-AI": 478.5,
+            "ASI": 1128.9
+          }
+        }
+      ]
+    },
+    "Eli's median (preset eli-08-16-26)": {
+      "baseline_milestone_dates": {
+        "AC": "2028-05-31",
+        "SAR": "2029-01-11",
+        "TED-AI": "2029-08-02",
+        "ASI": "2030-04-17"
+      },
+      "scenarios": [
+        {
+          "scenario": "Dario: 90-day gap from training (reference)",
+          "settings": {
+            "gap_days_counted_from_training": 90
+          },
+          "delay_days": {
+            "AC": 26.9,
+            "SAR": 91.4,
+            "TED-AI": 185.8,
+            "ASI": 256.0
+          },
+          "milestone_dates": {
+            "AC": "2028-06-27",
+            "SAR": "2029-04-13",
+            "TED-AI": "2030-02-04",
+            "ASI": "2030-12-29"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 90.0,
+            "SAR": 90.0,
+            "TED-AI": 90.0,
+            "ASI": 90.0
+          }
+        },
+        {
+          "scenario": "W=14: Eager shipper (2-wk prep, monthly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 14,
+            "release_interval_days": 30
+          },
+          "delay_days": {
+            "AC": 14.6,
+            "SAR": 47.7,
+            "TED-AI": 97.8,
+            "ASI": 132.3
+          },
+          "milestone_dates": {
+            "AC": "2028-06-15",
+            "SAR": "2029-02-28",
+            "TED-AI": "2029-11-08",
+            "ASI": "2030-08-27"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 51.7,
+            "SAR": 39.5,
+            "TED-AI": 53.0,
+            "ASI": 45.1
+          }
+        },
+        {
+          "scenario": "W=14: Current practice (2-mo prep, quarterly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 32.7,
+            "SAR": 114.1,
+            "TED-AI": 229.6,
+            "ASI": 320.6
+          },
+          "milestone_dates": {
+            "AC": "2028-07-03",
+            "SAR": "2029-05-05",
+            "TED-AI": "2030-03-20",
+            "ASI": "2031-03-03"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 129.8,
+            "SAR": 75.9,
+            "TED-AI": 124.8,
+            "ASI": 113.5
+          }
+        },
+        {
+          "scenario": "W=14: Cautious (4-mo prep, twice-yearly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 120,
+            "release_interval_days": 180
+          },
+          "delay_days": {
+            "AC": 49.1,
+            "SAR": 182.5,
+            "TED-AI": 370.4,
+            "ASI": 533.5
+          },
+          "milestone_dates": {
+            "AC": "2028-07-19",
+            "SAR": "2029-07-13",
+            "TED-AI": "2030-08-08",
+            "ASI": "2031-10-02"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 236.2,
+            "SAR": 234.3,
+            "TED-AI": 265.6,
+            "ASI": 146.4
+          }
+        },
+        {
+          "scenario": "W=90: Eager shipper (2-wk prep, monthly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 14,
+            "release_interval_days": 30
+          },
+          "delay_days": {
+            "AC": 33.0,
+            "SAR": 114.9,
+            "TED-AI": 233.1,
+            "ASI": 323.6
+          },
+          "milestone_dates": {
+            "AC": "2028-07-03",
+            "SAR": "2029-05-06",
+            "TED-AI": "2030-03-23",
+            "ASI": "2031-03-06"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 130.1,
+            "SAR": 106.7,
+            "TED-AI": 128.3,
+            "ASI": 116.4
+          }
+        },
+        {
+          "scenario": "W=90: Current practice (2-mo prep, quarterly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 45.8,
+            "SAR": 168.1,
+            "TED-AI": 342.0,
+            "ASI": 481.1
+          },
+          "milestone_dates": {
+            "AC": "2028-07-16",
+            "SAR": "2029-06-28",
+            "TED-AI": "2030-07-10",
+            "ASI": "2031-08-11"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 232.9,
+            "SAR": 219.9,
+            "TED-AI": 224.7,
+            "ASI": 184.0
+          }
+        },
+        {
+          "scenario": "W=90: Cautious (4-mo prep, twice-yearly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 120,
+            "release_interval_days": 180
+          },
+          "delay_days": {
+            "AC": 58.4,
+            "SAR": 229.5,
+            "TED-AI": 463.9,
+            "ASI": 661.4
+          },
+          "milestone_dates": {
+            "AC": "2028-07-29",
+            "SAR": "2029-08-29",
+            "TED-AI": "2030-11-09",
+            "ASI": "2032-02-07"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 245.6,
+            "SAR": 281.4,
+            "TED-AI": 359.1,
+            "ASI": 274.3
+          }
+        },
+        {
+          "scenario": "W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "2026-12-01": 60,
+              "2029-01-01": 365
+            },
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 64.4,
+            "SAR": 317.5,
+            "TED-AI": 664.0,
+            "ASI": 969.3
+          },
+          "milestone_dates": {
+            "AC": "2028-08-04",
+            "SAR": "2029-11-25",
+            "TED-AI": "2031-05-28",
+            "ASI": "2032-12-12"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 431.6,
+            "SAR": 459.3,
+            "TED-AI": 469.2,
+            "ASI": 492.1
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at the rule-start frontier capability": 60,
+              "model at AC capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 57.1,
+            "SAR": 292.4,
+            "TED-AI": 648.3,
+            "ASI": 957.6
+          },
+          "milestone_dates": {
+            "AC": "2028-07-27",
+            "SAR": "2029-10-31",
+            "TED-AI": "2031-05-12",
+            "ASI": "2032-11-30"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 334.3,
+            "SAR": 524.3,
+            "TED-AI": 543.5,
+            "ASI": 480.4
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at SAR capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 45.8,
+            "SAR": 184.2,
+            "TED-AI": 543.2,
+            "ASI": 862.8
+          },
+          "milestone_dates": {
+            "AC": "2028-07-16",
+            "SAR": "2029-07-14",
+            "TED-AI": "2031-01-27",
+            "ASI": "2032-08-27"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 232.9,
+            "SAR": 326.1,
+            "TED-AI": 528.4,
+            "ASI": 475.7
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at TED-AI capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 45.8,
+            "SAR": 176.1,
+            "TED-AI": 439.5,
+            "ASI": 772.6
+          },
+          "milestone_dates": {
+            "AC": "2028-07-16",
+            "SAR": "2029-07-06",
+            "TED-AI": "2030-10-16",
+            "ASI": "2032-05-29"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 232.9,
+            "SAR": 227.9,
+            "TED-AI": 334.7,
+            "ASI": 475.5
+          }
+        },
+        {
+          "scenario": "W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "2026-12-01": 60,
+              "2029-01-01": 730
+            },
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 69.7,
+            "SAR": 398.3,
+            "TED-AI": 942.6,
+            "ASI": 1417.7
+          },
+          "milestone_dates": {
+            "AC": "2028-08-09",
+            "SAR": "2030-02-13",
+            "TED-AI": "2032-03-02",
+            "ASI": "2034-03-05"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 616.8,
+            "SAR": 900.1,
+            "TED-AI": 837.7,
+            "ASI": 850.6
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at the rule-start frontier capability": 60,
+              "model at AC capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 62.6,
+            "SAR": 342.7,
+            "TED-AI": 917.9,
+            "ASI": 1383.3
+          },
+          "milestone_dates": {
+            "AC": "2028-08-02",
+            "SAR": "2029-12-20",
+            "TED-AI": "2032-02-06",
+            "ASI": "2034-01-29"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 429.8,
+            "SAR": 664.6,
+            "TED-AI": 903.0,
+            "ASI": 906.2
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at SAR capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 45.8,
+            "SAR": 191.8,
+            "TED-AI": 676.0,
+            "ASI": 1184.0
+          },
+          "milestone_dates": {
+            "AC": "2028-07-16",
+            "SAR": "2029-07-22",
+            "TED-AI": "2031-06-09",
+            "ASI": "2033-07-14"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 232.9,
+            "SAR": 333.6,
+            "TED-AI": 751.2,
+            "ASI": 886.9
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at TED-AI capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 45.8,
+            "SAR": 182.7,
+            "TED-AI": 516.7,
+            "ASI": 1005.6
+          },
+          "milestone_dates": {
+            "AC": "2028-07-16",
+            "SAR": "2029-07-13",
+            "TED-AI": "2031-01-01",
+            "ASI": "2033-01-17"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 232.9,
+            "SAR": 234.6,
+            "TED-AI": 501.9,
+            "ASI": 798.5
+          }
+        },
+        {
+          "scenario": "W=90: Current practice + never releases beyond SAR-level",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90,
+            "never_releases_beyond": "SAR"
+          },
+          "delay_days": {
+            "AC": 45.8,
+            "SAR": 168.1,
+            "TED-AI": 408.2,
+            "ASI": 1609.5
+          },
+          "milestone_dates": {
+            "AC": "2028-07-16",
+            "SAR": "2029-06-28",
+            "TED-AI": "2030-09-14",
+            "ASI": "2034-09-12"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 232.9,
+            "SAR": 219.9,
+            "TED-AI": 443.5,
+            "ASI": 1902.4
+          }
+        },
+        {
+          "scenario": "W=90: Current practice + never releases beyond AC",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90,
+            "never_releases_beyond": "AC"
+          },
+          "delay_days": {
+            "AC": 45.8,
+            "SAR": 189.8,
+            "TED-AI": 977.8,
+            "ASI": 3042.4
+          },
+          "milestone_dates": {
+            "AC": "2028-07-16",
+            "SAR": "2029-07-20",
+            "TED-AI": "2032-04-06",
+            "ASI": "2038-08-15"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 232.9,
+            "SAR": 368.7,
+            "TED-AI": 1360.1,
+            "ASI": 3682.3
+          }
+        }
+      ]
+    },
+    "Fast example (Q3.5 trajectory q35-near-ac-coding)": {
+      "baseline_milestone_dates": {
+        "AC": "2026-11-27",
+        "SAR": "2027-04-12",
+        "TED-AI": "2027-06-12",
+        "ASI": "2027-07-02"
+      },
+      "scenarios": [
+        {
+          "scenario": "Dario: 90-day gap from training (reference)",
+          "settings": {
+            "gap_days_counted_from_training": 90
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 52.0,
+            "TED-AI": 145.6,
+            "ASI": 222.2
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-03",
+            "TED-AI": "2027-11-05",
+            "ASI": "2028-02-09"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 90.0,
+            "TED-AI": 90.0,
+            "ASI": 90.0
+          }
+        },
+        {
+          "scenario": "W=14: Eager shipper (2-wk prep, monthly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 14,
+            "release_interval_days": 30
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 31.0,
+            "TED-AI": 84.2,
+            "ASI": 127.4
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-05-13",
+            "TED-AI": "2027-09-05",
+            "ASI": "2027-11-06"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 43.3,
+            "TED-AI": 37.8,
+            "ASI": 40.6
+          }
+        },
+        {
+          "scenario": "W=14: Current practice (2-mo prep, quarterly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 61.2,
+            "TED-AI": 172.9,
+            "ASI": 258.2
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-12",
+            "TED-AI": "2027-12-02",
+            "ASI": "2028-03-16"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 103.5,
+            "TED-AI": 96.4,
+            "ASI": 111.3
+          }
+        },
+        {
+          "scenario": "W=14: Cautious (4-mo prep, twice-yearly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 14,
+            "prep_days_before_public_release": 120,
+            "release_interval_days": 180
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 248.7,
+            "ASI": 388.3
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-02-16",
+            "ASI": "2028-07-25"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 262.2,
+            "ASI": 241.4
+          }
+        },
+        {
+          "scenario": "W=90: Eager shipper (2-wk prep, monthly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 14,
+            "release_interval_days": 30
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 60.9,
+            "TED-AI": 175.3,
+            "ASI": 268.2
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-12",
+            "TED-AI": "2027-12-05",
+            "ASI": "2028-03-26"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 121.2,
+            "TED-AI": 128.8,
+            "ASI": 121.3
+          }
+        },
+        {
+          "scenario": "W=90: Current practice (2-mo prep, quarterly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 238.6,
+            "ASI": 371.9
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-02-06",
+            "ASI": "2028-07-08"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 162.2,
+            "ASI": 225.0
+          }
+        },
+        {
+          "scenario": "W=90: Cautious (4-mo prep, twice-yearly releases)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 120,
+            "release_interval_days": 180
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 300.1,
+            "ASI": 480.4
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-04-08",
+            "ASI": "2028-10-25"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 313.7,
+            "ASI": 333.5
+          }
+        },
+        {
+          "scenario": "W=90: Increasingly reluctant (prep 2 mo now -> 1 yr by 2029, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "2026-12-01": 60,
+              "2029-01-01": 365
+            },
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 374.1,
+            "ASI": 627.9
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-06-21",
+            "ASI": "2029-03-21"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 387.6,
+            "ASI": 481.0
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 1 yr at AC, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at the rule-start frontier capability": 60,
+              "model at AC capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 439.6,
+            "ASI": 653.3
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-08-25",
+            "ASI": "2029-04-16"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 543.1,
+            "ASI": 506.4
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at SAR, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at SAR capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 370.2,
+            "ASI": 641.2
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-06-17",
+            "ASI": "2029-04-04"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 473.7,
+            "ASI": 494.2
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 1 yr at TED-AI, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at TED-AI capability": 365
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 298.0,
+            "ASI": 528.2
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-04-05",
+            "ASI": "2028-12-12"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 311.5,
+            "ASI": 381.3
+          }
+        },
+        {
+          "scenario": "W=90: Increasingly reluctant (prep 2 mo now -> 2 yr by 2029, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "2026-12-01": 60,
+              "2029-01-01": 730
+            },
+            "release_interval_days": 90
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 479.2,
+            "ASI": 960.9
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-10-04",
+            "ASI": "2030-02-17"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 672.8,
+            "ASI": 903.9
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo at today's frontier -> 2 yr at AC, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at the rule-start frontier capability": 60,
+              "model at AC capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 479.2,
+            "ASI": 960.9
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-10-04",
+            "ASI": "2030-02-17"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 672.8,
+            "ASI": 903.9
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at SAR, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at SAR capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 443.3,
+            "ASI": 905.9
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-08-29",
+            "ASI": "2029-12-24"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 546.8,
+            "ASI": 848.9
+          }
+        },
+        {
+          "scenario": "W=90: Reluctant as models get capable (prep 2 mo up to AC -> 2 yr at TED-AI, quarterly)",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": {
+              "model at AC capability": 60,
+              "model at TED-AI capability": 730
+            },
+            "release_interval_days": 90,
+            "prep_note": "linear in progress (log effective compute) between the points, flat outside them"
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 357.3,
+            "ASI": 644.2
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-06-04",
+            "ASI": "2029-04-07"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 370.9,
+            "ASI": 587.3
+          }
+        },
+        {
+          "scenario": "W=90: Current practice + never releases beyond SAR-level",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90,
+            "never_releases_beyond": "SAR"
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 69.0,
+            "TED-AI": 240.8,
+            "ASI": 579.1
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-20",
+            "TED-AI": "2028-02-08",
+            "ASI": "2029-02-01"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.0,
+            "SAR": 201.4,
+            "TED-AI": 232.9,
+            "ASI": 590.8
+          }
+        },
+        {
+          "scenario": "W=90: Current practice + never releases beyond AC",
+          "settings": {
+            "public_deployment_days_before_rnd_use": 90,
+            "prep_days_before_public_release": 60,
+            "release_interval_days": 90,
+            "never_releases_beyond": "AC"
+          },
+          "delay_days": {
+            "AC": 0.0,
+            "SAR": 72.2,
+            "TED-AI": 489.0,
+            "ASI": 1488.4
+          },
+          "milestone_dates": {
+            "AC": "2026-11-27",
+            "SAR": "2027-06-23",
+            "TED-AI": "2028-10-14",
+            "ASI": "2031-07-29"
+          },
+          "rnd_model_age_days_at_milestone": {
+            "AC": 0.9,
+            "SAR": 208.2,
+            "TED-AI": 686.3,
+            "ASI": 1705.2
+          }
+        }
+      ]
+    }
+  }
+}
